@@ -912,6 +912,80 @@
      }
     }
    ]
+  },
+  "14": {
+   "episode": "Ep. 95",
+   "games": [
+    {
+     "host": "Adam",
+     "teams": [
+      "Alex",
+      "Sam"
+     ],
+     "calls": {
+      "Adam": "Alex",
+      "Mike": "Sam",
+      "Sam": "Sam"
+     }
+    },
+    {
+     "host": "Mike",
+     "teams": [
+      "Garren",
+      "Calvin"
+     ],
+     "calls": {
+      "Adam": "Garren",
+      "Mike": "Garren",
+      "Sam": "Garren"
+     }
+    },
+    {
+     "host": "Sam",
+     "teams": [
+      "Nathan",
+      "Jay"
+     ],
+     "calls": {
+      "Adam": "Jay",
+      "Mike": "Nathan",
+      "Sam": "Nathan"
+     }
+    },
+    {
+     "teams": [
+      "Mike",
+      "Jon"
+     ],
+     "calls": {
+      "Adam": "Jon",
+      "Mike": "Jon",
+      "Sam": "Jon"
+     }
+    },
+    {
+     "teams": [
+      "Spencer",
+      "Eric"
+     ],
+     "calls": {
+      "Adam": "Eric",
+      "Mike": "Spencer",
+      "Sam": "Spencer"
+     }
+    },
+    {
+     "teams": [
+      "Adam",
+      "Jeremy"
+     ],
+     "calls": {
+      "Adam": "Adam",
+      "Mike": "Adam",
+      "Sam": "Adam"
+     }
+    }
+   ]
   }
  },
  "notes": [
@@ -920,6 +994,7 @@
   "Week 6 Adam vs Sam: Adam's cell was blank; filled in from the standings (he took himself).",
   "Week 6 Mike vs Mole: Mike switched to himself during recording (the rundown still says Mole).",
   "Week 1 has Sam and Adam only (Mike was out). Week 8 includes guest Nate.",
-  "Week 12: Mike missed the episode but sent in his picks (no Mike Game of the Week)."
+  "Week 12: Mike missed the episode but sent in his picks (no Mike Game of the Week).",
+  "Week 13: no podcast and no picks (show cancelled)."
  ]
 }
