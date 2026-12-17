@@ -5,6 +5,14 @@
  },
  "episodes": [
   {
+   "title": "All Good Things Must Come to an End",
+   "date": "2026-12-17T19:13:24.000Z",
+   "audio": "https://api.substack.com/feed/podcast/229779412/5253d9c3592469ba4b7d1b29bc4914a3.mp3",
+   "duration": 5523,
+   "desc": "In the Season Finale of the LEDG Podcast, Sam & Adam try to come to terms with the reason they both missed the playoffs. They also attempt to make sense of what might happen in the Playoff and Mole-off brackets. And even though only one person in the LEDG will feel pure fantasy football joy this hol",
+   "link": "https://theledgpodcast.substack.com/p/all-good-things-must-come-to-an-end"
+  },
+  {
    "title": "Ep. 95 - Didn’t We Just Draft Yesterday?",
    "date": "2026-12-11T18:29:26.000Z",
    "audio": "https://api.substack.com/feed/podcast/228916183/5ca666d5c8e76093abe346aa1343ef93.mp3",
@@ -109,5 +117,5 @@
    "link": "https://theledgpodcast.substack.com/p/ep-83-blood-and-revenge-are-hammering"
   }
  ],
- "updated": "2026-12-11T20:37:35.698Z"
+ "updated": "2026-12-17T22:46:20.234Z"
 }
